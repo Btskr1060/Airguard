@@ -1,0 +1,8 @@
+.env
+.myvenv/
+__pycache__/
+*.py[cod]
+uploads/*
+!uploads/.gitkeep
+ml/models/*
+!ml/models/.gitkeep
