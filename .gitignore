@@ -6,3 +6,5 @@ uploads/*
 !uploads/.gitkeep
 ml/models/*
 !ml/models/.gitkeep
+!ml/models/airguard_rf_model.pkl
+!ml/models/airguard_model.pkl

@@ -2,75 +2,99 @@
 
 Sensor-free air quality monitoring, forecasting, health guidance, and citizen complaint tracking.
 
-## Stage 1: project structure and database
+## PostgreSQL database setup
 
-This first stage creates the application folders and a MySQL schema matching the supplied database design document. It creates the database and its four specified tables without inserting invented pollution readings.
+This project now uses PostgreSQL. The schema follows the supplied database design and creates four tables: `users`, `air_quality_data`, `predictions`, and `complaints`. The setup script creates the `airguard` database if needed, then applies `database/schema.sql`. It does not insert invented air readings.
 
-### Project layout
+1. Install and start PostgreSQL.
+2. Edit the project `.env` file. Enter your local PostgreSQL password at `AIRGUARD_DB_PASSWORD` and replace the secret key placeholder with a long random value.
+3. Create and activate a virtual environment, then install requirements and set up the database:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python database/setup_database.py
+```
+
+The script uses PostgreSQL on `127.0.0.1:5432` by default and connects as the configured user (default `postgres`). The `.env` file is ignored by Git. Keep the database password there; do not paste it into chat or commit it.
+
+To enable OpenAQ refresh, set `AIRGUARD_OPENAQ_API_KEY` and comma-separated numeric `AIRGUARD_OPENAQ_LOCATIONS` values in `.env`. OpenAQ's API key is required. An administrator can then refresh the last 30 days of hourly readings from the Monitoring page. Matching historical weather fields are fetched from Open-Meteo when available.
+
+There is no general CPCB credential or endpoint configured in this project. For CPCB data, an administrator can import a provider export as CSV using the column names in `database/cpcb_import_template.csv`; imported rows are labeled `CPCB CSV`. The application does not claim to pull directly from CPCB unless an authorized endpoint is configured in a future integration.
+
+For an explicitly synthetic dashboard fixture, set `AIRGUARD_CONFIRM_SAMPLE_DATA=YES` in the current terminal and run `python database/seed_sample_data.py`. It inserts 72 rows labeled `Sample - not live`; forecast training excludes them. The script is never run by database setup.
+
+## Export Tamil Nadu monitoring locations
+
+Fill `AIRGUARD_OPENAQ_API_KEY` in `.env`, then run:
+
+```powershell
+python scripts/export_tamil_nadu_locations.py
+```
+
+The script writes OpenAQ locations to `database/tamil_nadu_locations.csv`. It filters using a broad Tamil Nadu coordinate box, which is approximate and may include stations near state borders. It does not print the API key or store it in the CSV. Your existing CPCB CSV remains separate.
+
+## Run the application
+
+```powershell
+python app.py
+```
+
+Open `http://127.0.0.1:5000`, create a citizen account, and sign in. Citizen registration cannot create an administrator account. To provision an administrator, run `python database/create_admin.py`; enter the credentials in the local terminal prompt. The password is not echoed or stored in plaintext.
+
+## Project layout
 
 ```text
 AirGuard/
 ├── app.py
 ├── config.py
 ├── requirements.txt
-├── .env.example
-├── database/
-│   └── schema.sql
-├── backend/
-│   ├── __init__.py
-│   ├── auth/
-│   ├── data/
-│   ├── forecasting/
-│   └── complaints/
-├── frontend/
-│   ├── static/css/
-│   ├── static/js/
-│   └── templates/
-├── ml/
-│   ├── data/
-│   └── models/
-├── uploads/                 # complaint photos; keep private
+├── database/                 # PostgreSQL schema and setup script
+├── backend/auth/             # Registration and login
+├── backend/data/             # Provider adapters
+├── backend/forecasting/      # Forecast generation
+├── backend/complaints/       # Citizen/admin complaint routes
+├── frontend/templates/       # Flask/Jinja pages
+├── frontend/static/          # CSS and JavaScript
+├── ml/                       # Model utilities and artifacts
+├── uploads/                  # Complaint photos; private local storage
 └── tests/
 ```
 
-### Create the database
+## Data handling
 
-Install MySQL 8+, then run the script from a MySQL client:
+- Data sources and observation times must be shown with every reading.
+- Synthetic fixtures must have a source such as `Sample - not live`; they are not current or official measurements.
+- Missing provider data should be displayed as unavailable, not replaced with a fabricated value.
+- Citizen complaints are stored and tracked inside this app. They are not automatically sent to government authorities.
+- Forecasts are estimates. Health guidance is general and should not be presented as medical advice.
 
-```bash
-mysql -u root -p < database/schema.sql
+## Included features
+
+- Citizen registration and login use Werkzeug password hashes and CSRF-protected forms. Use `python database/create_admin.py` to provision an administrator from the local terminal; it prompts for the password without echoing it.
+- Monitoring shows timestamped source data, a PM2.5 chart, and a map for records with coordinates.
+- Admins can refresh OpenAQ hourly readings and matching Open-Meteo historical weather or import CPCB CSV exports.
+- The forecast page uses the supplied trained Random Forest and trains a Linear Regression comparison from stored history. The Random Forest uses coordinates and calendar fields derived from each of the 24 forecast timestamps; Linear Regression additionally needs enough complete historical rows.
+- Citizens can submit complaints with a description, location, coordinates, and optional image. Admins can update status and record remarks. Complaints stay inside AirGuard and are not automatically sent to authorities.
+- The complaint map shows only reports with user-supplied coordinates.
+
+The active supplied Random Forest artifact is `ml/models/airguard_model.pkl`, saved with scikit-learn 1.6.1. Its exact input columns are `latitude`, `longitude`, `hour`, `day`, `month`, and `dayofweek`. The forecast page checks this feature contract and the scikit-learn version before prediction. The earlier `airguard_rf_model.pkl` artifact is retained but is no longer used by the forecast page. Both are joblib/pickle-based files; only load model files from a trusted source.
+
+To append model estimates to the supplied air-quality CSV, run this from the project root after installing the pinned requirements:
+
+```powershell
+python scripts/predict_csv.py
 ```
 
-The schema creates the `airguard` database and the four specified tables: `users`, `air_quality_data`, `predictions`, and `complaints`. `complaints.user_id` references `users.user_id`.
+The script reads `ml/data/air_quality_input.csv`, predicts rows where `pollutant_id` is `PM2.5`, and writes `ml/data/airguard_model_predictions.csv`. `actual_pm25_avg` is copied from the source `pollutant_avg` column; `NA` values remain blank while a prediction is still produced. This target mapping is an assumption because the model artifact does not record a target name. Use `--input`, `--output`, or `--model` to provide alternate paths.
 
-### Data integrity notes
+## Checks
 
-- `air_quality_data.source` identifies where each value came from. Use an explicit source value such as `Sample - not live` for fixtures.
-- Forecast records store model name, generation time, and target time.
-- Complaints are tracked inside AirGuard. The schema does not imply that a complaint is sent to an authority.
-- Do not use the sample rows as live or official measurements.
+After installing the application requirements, run the forecast unit checks with:
 
-Next stage: implement registration and login with password hashing, validation, and role checks.
-
-## Stage 2: authentication
-
-Citizen registration and login are now implemented against the documented `users` table. Passwords are stored using Werkzeug's password hash helpers, SQL uses parameters, sessions are cleared on login/logout, and forms have CSRF protection. Registration always creates a citizen account; it cannot grant administrator access.
-
-To create the database, open the project `.env` file, replace `PASTE_YOUR_MYSQL_PASSWORD_HERE` with your local MySQL password, and replace the secret key placeholder with a long random value. Then run:
-
-```bash
-python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python database/setup_database.py
+```powershell
+python -m unittest discover -s tests -v
 ```
 
-The database setup script reads `AIRGUARD_DB_HOST`, `AIRGUARD_DB_PORT`, `AIRGUARD_DB_USER`, and `AIRGUARD_DB_PASSWORD` from `.env`, then executes `database/schema.sql`. The `.env` file is ignored by Git. Keep your password in that local file and do not paste it into chat.
-
-To start the current app after the schema is installed:
-
-```bash
-python app.py
-```
-
-Open `http://127.0.0.1:5000`. Use the registration page to create the first citizen. Demo identities in the schema have no password and are not login accounts. For deployment, set `AIRGUARD_COOKIE_SECURE=1` behind HTTPS and use a production WSGI server.
+These checks use in-memory synthetic rows only. They do not insert data into PostgreSQL or show synthetic readings in the app. To run the CSV inference workflow, use `python scripts/predict_csv.py` as described above.

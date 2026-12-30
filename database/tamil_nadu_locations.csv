@@ -1,0 +1,99 @@
+﻿provider,location_id,location_name,locality,state,latitude,longitude,source_url,retrieved_at_utc,filter_method
+OpenAQ,378,Alandur Bus Depot,,Tamil Nadu (approximate bounds),12.99711389,80.19151667,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,412,"Peenya, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),13.0339,77.51321111,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,594,"BTM Layout, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.912811110000002,77.60921944,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,797,City Railway Station - KSPCB,,Tamil Nadu (approximate bounds),12.9773472,77.5706972222222,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,2461,US Diplomatic Post: Chennai,,Tamil Nadu (approximate bounds),13.052371,80.251932,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,2549,IIT,,Tamil Nadu (approximate bounds),12.992513890000001,80.23744722,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,2586,"Manali, Chennai - CPCB",,Tamil Nadu (approximate bounds),13.164544,80.26285,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,2589,SaneguravaHalli - KSPCB,,Tamil Nadu (approximate bounds),12.9916694,77.5458305555555,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,2592,"BWSSB Kadabesanahalli, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.93890556,77.69727222,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5547,"BWSSB Kadabesanahalli, Bengaluru - CPCB",,Tamil Nadu (approximate bounds),12.9352049,77.6814488,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5548,"BTM Layout, Bengaluru - CPCB",,Tamil Nadu (approximate bounds),12.9135218,77.5950804,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5558,"Alandur Bus Depot, Chennai - CPCB",,Tamil Nadu (approximate bounds),12.909916100000002,80.1076538,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5574,"City Railway Station, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.9756843,77.5660749,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5607,"Peenya, Bengaluru - CPCB",,Tamil Nadu (approximate bounds),13.0270199,77.494094,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5644,"Sanegurava Halli, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.990328,77.5431385,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5646,"Plammoodu, Thiruvananthapuram - Kerala PCB",,Tamil Nadu (approximate bounds),8.5149093,76.9435879,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5649,"Tirumala, Tirupati - APPCB",,Tamil Nadu (approximate bounds),13.67,79.35,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,5655,"Velachery Res. Area, Chennai - CPCB",,Tamil Nadu (approximate bounds),13.0052189,80.2398125,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6920,"Manali Village, Chennai - TNPCB",,Tamil Nadu (approximate bounds),11.258244,77.552429,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6954,"Chikkaballapur Rural, Chikkaballapur - KSPCB",,Tamil Nadu (approximate bounds),13.428828,77.731418,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6966,"Udyogamandal, Eloor - Kerala PCB",,Tamil Nadu (approximate bounds),10.073232,76.302765,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6973,"Jayanagar 5th Block, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.920984,77.584908,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6974,"Bapuji Nagar, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.951913,77.539784,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6975,"Silk Board, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.917348,77.622813,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6983,"Hombegowda Nagar, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.938539,77.5901,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6984,"Hebbal, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),13.029152,77.585901,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,7289,"Hebbal 1st Stage, Mysuru - KSPCB",,Tamil Nadu (approximate bounds),12.21041,76.37376,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,7901,"Corporation Ground, Thrissur- Kerala PCB",,Tamil Nadu (approximate bounds),10.522198,76.24085,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,8153,"Urban, Chamarajanagar - KSPCB",,Tamil Nadu (approximate bounds),11.55358,76.55521,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,8190,"Kariavattom, Thiruvananthapuram - Kerala PCB",,Tamil Nadu (approximate bounds),8.5637,76.8865,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,8558,Chennai,India,Tamil Nadu (approximate bounds),13.08784,80.278475,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,8914,"SIDCO Kurichi, Coimbatore - TNPCB",,Tamil Nadu (approximate bounds),10.942451,76.978996,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,8916,"Vyttila, Kochi - Kerala PCB",,Tamil Nadu (approximate bounds),9.969447,76.321186,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,10609,"Hebbal 1st Stage, Mysuru - KSPCB",,Tamil Nadu (approximate bounds),12.210409999999998,76.37376,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,10780,"Manali Village, Chennai - TNPCB",,Tamil Nadu (approximate bounds),13.1662,80.2584,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,10909,"Vijay Nagar, Ramanagara - KSPCB",,Tamil Nadu (approximate bounds),12.733409,77.298051,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,10915,"Polayathode, Kollam - Kerala PCB",,Tamil Nadu (approximate bounds),8.8787,76.6073,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,10916,"Kacheripady, Ernakulam - Kerala PCB",,Tamil Nadu (approximate bounds),9.985653,76.281342,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,11578,"Royapuram, Chennai - TNPCB",,Tamil Nadu (approximate bounds),13.1036,80.2909,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,11579,"Kodungaiyur, Chennai - TNPCB",,Tamil Nadu (approximate bounds),13.1278,80.2642,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,11580,"Meelavittan, Thoothukudi - TNPCB",,Tamil Nadu (approximate bounds),8.816428,78.099039,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,11581,"Arumbakkam, Chennai - TNPCB",,Tamil Nadu (approximate bounds),13.0664,80.2112,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,12046,"Perungudi, Chennai - TNPCB",,Tamil Nadu (approximate bounds),12.9533,80.2357,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,45008,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",,Tamil Nadu (approximate bounds),13.4127,80.1081,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,60656,"Tamaka Ind. Area, Kolar - KSPCB",,Tamil Nadu (approximate bounds),13.1276288,78.1570122,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,60659,"Jawahar Nagar, Puducherry - PPCC",,Tamil Nadu (approximate bounds),11.9309,79.8027,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,223145,"B.Katihalli, Hassan - KSPCB",,Tamil Nadu (approximate bounds),13.008556,76.12525800000002,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,229473,blore_India_07_14_official,,Tamil Nadu (approximate bounds),13.003347077,77.628012188,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358448,"Kumaran College, Tirupur - TNPCB",,Tamil Nadu (approximate bounds),11.0973603,77.3228673,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358450,"Bombay Castel, Ooty - TNPCB",,Tamil Nadu (approximate bounds),11.4068288,76.7138973,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358451,"Vasanthapuram, Vellore - TNPCB",,Tamil Nadu (approximate bounds),12.909494,79.131861,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358452,"Chalai Bazaar, Ramanathapuram - TNPCB",,Tamil Nadu (approximate bounds),9.36399,78.831977,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358453,"Mendonsa Colony, Dindigul - TNPCB",,Tamil Nadu (approximate bounds),10.358535,77.984321,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358454,"SIPCOT Phase-1, Hosur - TNPCB",,Tamil Nadu (approximate bounds),12.746998,77.813811,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358455,"Sona College of Technology, Salem - TNPCB",,Tamil Nadu (approximate bounds),11.679111,78.125052,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358457,"PSG College of Arts and Science, Coimbatore - TNPCB",,Tamil Nadu (approximate bounds),11.0328,77.0349,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,358627,"Crescent University, Chengalpattu - TNPCB",,Tamil Nadu (approximate bounds),12.877731599999999,80.08348070000001,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,2498781,SiriJaya,,Tamil Nadu (approximate bounds),12.909153635368195,77.52476183092863,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409312,"BWSSB Kadabesanahalli, Bengaluru - CPCB",,Tamil Nadu (approximate bounds),12.9352049,77.6814488,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409319,"Alandur Bus Depot, Chennai - CPCB",,Tamil Nadu (approximate bounds),12.9099161,80.1076538,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409335,"B.Katihalli, Hassan - KSPCB",,Tamil Nadu (approximate bounds),13.008556,76.125258,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409343,"Keelapalur, Ariyalur - TNPCB",,Tamil Nadu (approximate bounds),11.06825,79.07033,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409344,"Municipal Corporation Office, Tirunelveli - TNPCB",,Tamil Nadu (approximate bounds),8.728442,77.6962,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409345,"Parisutham Nagar, Thanjavur - TNPCB",,Tamil Nadu (approximate bounds),10.7654824,79.1389968,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409346,"Semmandalam, Cuddalore - TNPCB",,Tamil Nadu (approximate bounds),11.7637683,79.7499835,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409347,"SIPCOT Phase-1, Hosur - TNPCB",,Tamil Nadu (approximate bounds),12.746998,77.813811,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409348,"Uchapatti, Madurai - TNPCB",,Tamil Nadu (approximate bounds),9.865935,78.022669,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409349,"Vasanthapuram, Vellore - TNPCB",,Tamil Nadu (approximate bounds),12.909494,79.131861,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409350,"Velippalayam, Nagapattinam - TNPCB",,Tamil Nadu (approximate bounds),10.798548,79.838212,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409351,"VOC Nagar_SIPCOT, Ranipet - TNPCB",,Tamil Nadu (approximate bounds),12.952707,79.30394,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409353,"Kilambi, Kanchipuram - TNPCB",,Tamil Nadu (approximate bounds),12.864618,79.659968,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409354,"Kudikadu, Cuddalore - TNPCB",,Tamil Nadu (approximate bounds),11.6829898,79.7532099,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409355,"Sona College of Technology, Salem - TNPCB",,Tamil Nadu (approximate bounds),11.679111,78.125052,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409356,"Bharathidasan University, Palkalaiperur - TNPCB",,Tamil Nadu (approximate bounds),10.681158,78.74174599999999,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409357,"Kamadenu Nagar, Karur - TNPCB",,Tamil Nadu (approximate bounds),10.96782,78.080882,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409358,"St Joseph College, Tiruchirappalli - TNPCB",,Tamil Nadu (approximate bounds),10.830158,78.691849,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409372,"Gangineni Cheruvu, Chittoor - APPCB",,Tamil Nadu (approximate bounds),13.20488,79.097889,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409373,"Vaikuntapuram, Tirupathi - APPCB",,Tamil Nadu (approximate bounds),13.615387,79.40923000000001,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409385,"RVCE-Mailasandra, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.921418,77.502466,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409388,"Kasturi Nagar, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),13.003872,77.664217,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409389,"Thimmalapura, Tumakuru - KSPCB",,Tamil Nadu (approximate bounds),13.377516,77.09907199999999,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409393,"Shivapura_Peenya, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),13.0246342,77.5080115,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409434,"Jigani, Bengaluru - KSPCB",,Tamil Nadu (approximate bounds),12.7816279,77.6299145,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409516,"SIPCOT Nathampannai, Pudukottai - TNPCB",,Tamil Nadu (approximate bounds),10.423417,78.784889,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409517,"Collectorate Office, Virudhunagar - TNPCB",,Tamil Nadu (approximate bounds),9.559382,77.948828,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3409527,"SIPCOT Industrial Park, Perundurai - TNPCB",,Tamil Nadu (approximate bounds),11.258242,77.552761,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,3774726,"Ponnusamy Nagar, Namakkal - TNPCB",,Tamil Nadu (approximate bounds),11.273992,78.163545,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6119271,Kumaraswamy Layout,,Tamil Nadu (approximate bounds),12.9044,77.5649,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6146655,Bellandur,,Tamil Nadu (approximate bounds),12.9178128,77.6955288,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6193521,Maitreye Weather Station,,Tamil Nadu (approximate bounds),12.0000374,79.8180856,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6206921,Koramangala,,Tamil Nadu (approximate bounds),12.9370223,77.6115928,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6244030,Auroville,,Tamil Nadu (approximate bounds),12.000079,79.818104,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6250953,"Elamkulam, Malappuram - Kerala ELWOIC",,Tamil Nadu (approximate bounds),10.89235897883435,76.23440154833858,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6514356,"Malleswaram, Bangalore ",,Tamil Nadu (approximate bounds),13.00074,77.56952,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6551992,Ambalamugal ,,Tamil Nadu (approximate bounds),9.962843581133788,76.37254600354636,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6552035,Ambalamugal ,,Tamil Nadu (approximate bounds),9.96234,76.37288,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6552300,Chennai,,Tamil Nadu (approximate bounds),12.99121,80.235,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds
+OpenAQ,6552399,Ant Gradient,,Tamil Nadu (approximate bounds),13.0290333,80.2585626,https://api.openaq.org/v3/locations,2026-12-29T06:57:18+00:00,approximate coordinate bounds

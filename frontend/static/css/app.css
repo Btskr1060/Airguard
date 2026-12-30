@@ -1,6 +1,0 @@
-:root { --airguard-green: #16845b; --airguard-ink: #17342d; }
-body { background: #f5f8f6; color: var(--airguard-ink); }
-.navbar { background: var(--airguard-green) !important; }
-.auth-card { max-width: 520px; border: 0; border-radius: 1rem; margin-top: clamp(1rem, 8vh, 5rem); }
-.card { border-color: #e1ebe5; border-radius: .9rem; }
-.eyebrow { color: var(--airguard-green); font-size: .75rem; font-weight: 700; letter-spacing: .11em; }
